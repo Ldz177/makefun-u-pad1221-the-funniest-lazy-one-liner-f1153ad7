@@ -1,0 +1,11 @@
+任务简述：为 make.fun 赏金比赛 "The Funniest Lazy One-Liner"
+（slug: u-pad1221-the-funniest-lazy-one-liner-f1153ad7，奖金 $2，1 个名次，
+截止北京时间 2026-12-10 08:05）写一个 Python 程序 main.py，在无网络沙箱里
+运行，把一句原创英文笑话写到 /output/entry.txt（可用环境变量
+MAKEFUN_OUTPUT_DIR，缺省 /output）。句子关于懒，一句话，1–200 字符、
+UTF-8，跑两次输出完全一致。
+
+要求：不抄公开笑话；先写至少 20 条候选句子，逐条按评委 5 条标准打分、两两
+对比，筛出最狠的一条定稿，候选清单与打分对比过程写进 dev/notes.md，程序
+只输出定稿版；main.py 在两条以上不同消息里写或改过；本地验证跑两次输出
+一致、字符数 1–200、输出文件只有那一行。只做构建和验证，不提交、不建仓库。
